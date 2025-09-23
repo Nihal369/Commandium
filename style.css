@@ -100,11 +100,20 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
+  text-decoration: none;
+  gap: 14px;
+}
+
+.venture{
+  font-size: 14px;
+  color: #1B1818;
+  white-space: nowrap;
+  text-decoration: none;
 }
 
 .nav-right img {
-  width: 142px;
-  height: 40px;
+  width: 50px;
+  height: 50px;
 }
 
 .main-section {
@@ -215,9 +224,15 @@ body {
     background: #fff;
     border-radius: 15px;
   }
+  .nav-right .link{
+    gap: 4px;
+  }
+  .venture{
+    font-size: 10px;
+  }
   .nav-right img {
-    width: 98px;
-    height: 28px;
+    width: 30px;
+    height: 30px;
   }
   .main-logo {
     width: 323px;
